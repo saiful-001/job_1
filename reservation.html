@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book A Table | The Minimal Bistro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="header-top py-2 px-3 d-flex justify-content-between align-items-center">
+        <div><span>📧 info@minimalbistro.com</span></div>
+        <div><span id="live-clock" class="text-muted"></span></div>
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light px-4">
+        <a class="navbar-brand fw-bold" href="index.html">MINIMAL BISTRO</a>
+    </nav>
+
+    <div class="bg-light py-3 border-bottom">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0 small">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-secondary text-decoration-none">Home</a></li>
+                    <li class="breadcrumb-item active">Reservation</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <div class="container my-5" style="max-width: 600px;">
+        <div class="card p-4 shadow-sm">
+            <h3 class="fw-bold text-center mb-4">Table Reservation</h3>
+            <form id="reservationForm">
+                <div class="mb-3">
+                    <label class="form-label small">Full Name</label>
+                    <input type="text" id="resName" class="form-control rounded-0" required>
+                </div>
+                <div class="row g-3 mb-3">
+                    <div class="col-md-6">
+                        <label class="form-label small">Email Address</label>
+                        <input type="email" class="form-control rounded-0" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label small">Phone Number</label>
+                        <input type="tel" class="form-control rounded-0" required>
+                    </div>
+                </div>
+                <div class="row g-3 mb-3">
+                    <div class="col-md-4">
+                        <label class="form-label small">Guests</label>
+                        <input type="number" id="resGuests" class="form-control rounded-0" min="1" max="20" value="2" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label small">Date</label>
+                        <input type="date" id="resDate" class="form-control rounded-0" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label small">Time</label>
+                        <input type="time" id="resTime" class="form-control rounded-0" required>
+                    </div>
+                </div>
+                <div class="mb-4">
+                    <label class="form-label small">Special Requests (Optional)</label>
+                    <textarea class="form-control rounded-0" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-custom w-100 py-2">Submit Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal fade" id="confirmationModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-0">
+                <div class="modal-header bg-dark text-white rounded-0">
+                    <h5 class="modal-title fw-bold">Reservation Confirmed</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center py-4">
+                    <p class="mb-1 text-success fw-bold">Thank you for choosing us, <span id="modalName"></span>!</p>
+                    <p class="text-muted small">Your arrangement details are processed:</p>
+                    <div class="bg-light p-3 border mt-3 text-start small">
+                        <strong>Party Size:</strong> <span id="modalGuests"></span> Guests<br>
+                        <strong>Date:</strong> <span id="modalDate"></span><br>
+                        <strong>Arrival Window:</strong> <span id="modalTime"></span>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-custom btn-sm" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 small">&copy; 2026 Minimal Bistro</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

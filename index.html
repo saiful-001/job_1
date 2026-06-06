@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Minimal Bistro | Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="header-top py-2 px-3 d-flex flex-wrap justify-content-between align-items-center">
+        <div>
+            <span class="me-3">📧 info@minimalbistro.com</span>
+            <span>📞 +1 (555) 019-2834</span>
+        </div>
+        <div class="d-flex align-items-center">
+            <span id="live-clock" class="me-3 text-muted"></span>
+            <a href="reservation.html" class="me-3 text-decoration-underline">Book a Table</a>
+            <a href="login.html" class="me-2">Login</a> | <a href="signup.html" class="ms-2">Register</a>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold tracking-widest" href="index.html">MINIMAL BISTRO</a>
+            <button class="navbar-expand-lg navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reservation.html">Reservation</a></li>
+                    <li class="nav-item"><a class="nav-link" href="signup.html">Register</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="height: 450px; background: #222;">
+                <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=80" class="d-block w-100 h-100 object-fit-cover opacity-50" alt="Restaurant Interior">
+                <div class="carousel-caption d-flex flex-column h-100 justify-content-center align-items-center">
+                    <h1 class="display-4 fw-bold">Honest Ingredients. Timeless Craft.</h1>
+                    <p class="lead">Experience culinary minimalism at its finest.</p>
+                    <a href="reservation.html" class="btn btn-custom px-4 py-2 mt-2">Book a Table</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="height: 450px; background: #222;">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80" class="d-block w-100 h-100 object-fit-cover opacity-50" alt="Plated Meal">
+                <div class="carousel-caption d-flex flex-column h-100 justify-content-center align-items-center">
+                    <h1 class="display-4 fw-bold">Seasonal Menus</h1>
+                    <p class="lead">Fresh, Locally sourced dishes optimized for peak flavor.</p>
+                    <a href="menu.html" class="btn btn-custom px-4 py-2 mt-2">View Menu</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-source="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-source="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <div class="container my-5 py-4">
+        <h2 class="text-center mb-4 fw-bold tracking-tight">Today's Specialties</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Salmon Bowl">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Seared Salmon Bowl</h5>
+                        <p class="card-text text-muted flex-grow-1">Fresh Atlantic salmon serving alongside wild greens, quinoa, and house vinegarette.</p>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="fw-bold">$24.00</span>
+                            <a href="detail.html" class="btn btn-sm btn-custom">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Woodfired Pizza">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Artisan Margherita</h5>
+                        <p class="card-text text-muted flex-grow-1">San Marzano tomatoes, fresh buffalo mozzarella, hand-picked basil, and extra virgin olive oil.</p>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="fw-bold">$18.00</span>
+                            <a href="detail.html" class="btn btn-sm btn-custom">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Pancakes">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Buttermilk Stack</h5>
+                        <p class="card-text text-muted flex-grow-1">Light fluffly signature stack layered with pure maple syrup and wild forest berries.</p>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="fw-bold">$14.50</span>
+                            <a href="detail.html" class="btn btn-sm btn-custom">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-light py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" class="img-fluid w-100 shadow-sm" alt="Chef recommendation platter">
+                </div>
+                <div class="col-md-6 ps-md-5">
+                    <span class="text-uppercase tracking-wider text-muted small d-block mb-2">Curated Recommendation</span>
+                    <h2 class="fw-bold mb-3">The Smoked Beef Tenderloin</h2>
+                    <p class="text-muted">Aged for 28 days and smoked slowly over choice hickory wood. Served over garlic whipped potatoes with charbroiled heirloom asparagus. Specially selected by our head chef this week.</p>
+                    <a href="menu.html" class="btn btn-outline-custom mt-2">Explore Menu</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5 py-4">
+        <h2 class="text-center mb-5 fw-bold">Guest Experiences</h2>
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-5">
+                <div class="card p-4 bg-light border-0">
+                    <p class="fst-italic text-muted">"The atmosphere is beautifully stark and quiet. No unnecessary noise, just incredible presentation and robust, clean flavors."</p>
+                    <h6 class="fw-bold mb-0 mt-3">— Eleanor R.</h6>
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div class="card p-4 bg-light border-0">
+                    <p class="fst-italic text-muted">"Unbelievable attention to detail. The online table reservation took seconds, and the service was wonderfully attentive."</p>
+                    <h6 class="fw-bold mb-0 mt-3">— Marcus T.</h6>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="border-top border-bottom py-5 bg-light">
+        <div class="container text-center max-w-md" style="max-width: 600px;">
+            <h4 class="fw-bold mb-2">Join the Club</h4>
+            <p class="text-muted mb-4 small">Receive exclusive invitations to seasonal tastings and menu releases.</p>
+            <form class="d-flex">
+                <input type="email" class="form-control rounded-0 border-end-0" placeholder="Your email address" required>
+                <button type="submit" class="btn btn-custom px-4">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 border-bottom pb-4 mb-3">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3 text-white">MINIMAL BISTRO</h5>
+                    <p class="small text-muted">Redefining modern casual dining through clean cooking methodologies and minimalist interior designs.</p>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="text-uppercase fw-bold text-white small mb-3">Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="index.html">Home</a></li>
+                        <li class="mb-2"><a href="menu.html">Menu</a></li>
+                        <li class="mb-2"><a href="reservation.html">Reservations</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-uppercase fw-bold text-white small mb-3">Hours</h6>
+                    <ul class="list-unstyled small text-muted">
+                        <li class="mb-1">Mon - Fri: 11:00 AM - 10:00 PM</li>
+                        <li class="mb-1">Sat - Sun: 10:00 AM - 11:00 PM</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-uppercase fw-bold text-white small mb-3">Follow Us</h6>
+                    <a href="#" class="me-3 small">Instagram</a>
+                    <a href="#" class="me-3 small">Facebook</a>
+                    <a href="#" class="small">Twitter</a>
+                </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center flex-wrap small text-muted">
+                <span>&copy; 2026 Minimal Bistro. All Rights Reserved.</span>
+                <span>Designed Safely to Spec</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

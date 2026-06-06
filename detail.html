@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dish Details | The Minimal Bistro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="header-top py-2 px-3 d-flex justify-content-between align-items-center">
+        <div><span>📧 info@minimalbistro.com</span></div>
+        <div><span id="live-clock" class="text-muted"></span></div>
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light px-4">
+        <a class="navbar-brand fw-bold" href="index.html">MINIMAL BISTRO</a>
+    </nav>
+
+    <div class="bg-light py-3 border-bottom">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0 small">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-secondary text-decoration-none">Home</a></li>
+                    <li class="breadcrumb-item"><a href="menu.html" class="text-secondary text-decoration-none">Menu</a></li>
+                    <li class="breadcrumb-item active">Seared Salmon Bowl</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <div class="row mb-5">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <div class="zoom-container border">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" class="img-fluid w-100" alt="Detailed Salmon View">
+                </div>
+                <p class="text-center text-muted small mt-2">Hover over image to zoom</p>
+            </div>
+
+            <div class="col-md-6 ps-md-4">
+                <h2 class="fw-bold">Seared Salmon Bowl</h2>
+                <h3 class="text-muted my-3">$24.00</h3>
+                <hr>
+                <p class="small"><strong>Ingredients:</strong> Atlantic Salmon, organic quinoa, wild organic greens, cherry tomatoes, cucumbers, citrus-herb olive dressing.</p>
+                
+                <div class="my-4">
+                    <label for="quantity" class="form-label small fw-bold">Quantity:</label>
+                    <select id="quantity" class="form-select rounded-0 inline-block w-25" style="width: 80px !important;">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                    </select>
+                </div>
+                <button class="btn btn-custom px-5 py-2 rounded-0">Order Now</button>
+            </div>
+        </div>
+
+        <div class="row border-top pt-4 mb-5">
+            <div class="col-md-8">
+                <h5 class="fw-bold">Full Description & Nutritional Value</h5>
+                <p class="text-muted small">Our salmon is responsibly sourced directly from sustainable fisheries. It is lightly pan-seared to crisp perfection keeping the inner profile moist and highly nutrient dense. Packed with vital Omega-3 fatty acids, protein, and antioxidants.</p>
+            </div>
+            <div class="col-md-4 bg-light p-3 border">
+                <h6 class="fw-bold">Nutrition Info</h6>
+                <ul class="list-unstyled small text-muted mb-0">
+                    <li>Calories: 580 kcal</li>
+                    <li>Proteins: 42g</li>
+                    <li>Carbohydrates: 34g</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="border-top pt-4">
+            <h5 class="fw-bold mb-4">You May Also Match With</h5>
+            <div class="row g-3">
+                <div class="col-6 col-md-3">
+                    <div class="card h-100 text-center p-2">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=150&q=80" class="card-img-top object-fit-cover" height="120" alt="pizza preview">
+                        <span class="small fw-bold mt-2">Margherita</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 small">&copy; 2026 Minimal Bistro</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
